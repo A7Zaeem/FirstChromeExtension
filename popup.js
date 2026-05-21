@@ -1,0 +1,1 @@
+console.log("this is a popup, should appear in the console")
